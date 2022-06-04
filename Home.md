@@ -8,9 +8,8 @@
     <a target="_blank" href="https://github.com/RealLanta/lantawrt-cr6608/wiki">
     <img src="https://img.shields.io/badge/Wiki-2022--06--05-blue">
   </a>
-  </p>
-
 请在右侧导航中选择条目查看！
+  </p>
 
 ## 更改
 
