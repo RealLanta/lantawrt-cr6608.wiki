@@ -9,3 +9,9 @@
     <img src="https://img.shields.io/badge/Wiki-2022--06--05-blue">
   </a>
   </p>
+
+# 疑难解答
+
+在这里你或许可以找到一些问题的答案
+
+- 软件源找不到软件？
