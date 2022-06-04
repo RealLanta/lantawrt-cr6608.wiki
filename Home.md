@@ -11,7 +11,7 @@
 请在右侧导航中选择条目查看！
   </p>
 
-## 更改
+# 更改
 
 - 增加了[Hello World](https://github.com/jerrykuku/luci-app-vssr)（默认开启SSR、SS、V2ray、VLESS、Trojan的支持）
 - 增加了Adbyby Plus+
