@@ -14,7 +14,7 @@
 # 更改
 
 - 增加了[Hello World](https://github.com/jerrykuku/luci-app-vssr)（默认开启SSR、SS、V2ray、VLESS、Trojan的支持）
+- 增加了[OpenClash](https://github.com/vernesong/OpenClash)
 - 增加了Adblock
 - 增加了UPNP
 - 增加了htop（方便查看系统占用）
-- 默认开启iPv6Helper
